@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"dg-path":"00 - Sistema/Ações/Forçar Dados.md","permalink":"/00 - Sistema/Ações/Forçar Dados/","tags":["mecânica","aylar"],"created":"2026-01-06T20:34:07.617+00:00","updated":"2026-01-17T03:33:25.914+00:00"}
+{"dg-publish":true,"dg-path":"00 - Sistema/Ações/Forçar Dados.md","permalink":"/00 - Sistema/Ações/Forçar Dados/","tags":["mecânica","aylar"],"created":"2026-01-06T20:34:07.617+00:00","updated":"2026-01-24T14:15:35.989+00:00"}
 ---
 
 ## Overview
 
 **Tipo:** <span style="color:rgb(146, 208, 80)">Ação Livre</span>
-**Última Modificação:** [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/changelog-v0.2.0\|v0.2.0]]
+**Última Modificação:** [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]]
 
 ## Descrição
 

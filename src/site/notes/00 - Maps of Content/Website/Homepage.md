@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"dg-path":"Homepage.md","permalink":"/Homepage/","title":"O Universo de Aylar","hide":true,"tags":["gardenEntry"],"created":"2026-01-15T13:54:26.772+00:00","updated":"2026-01-24T14:15:54.418+00:00"}
+{"dg-publish":true,"dg-path":"Homepage.md","permalink":"/Homepage/","title":"O Universo de Aylar","hide":true,"tags":["gardenEntry"],"created":"2026-01-15T13:54:26.772+00:00","updated":"2026-01-24T14:59:02.908+00:00"}
 ---
 
 # O Universo de Aylar
 
-Bem vindos ao Universo de Aylar, um lugar onde terão acesso direto a uma parte do meu Vault do Obsidian, organizado num formato de Wiki, para fácil acesso a informações sobre o Sistema e o Universo dos TTRPGs que (ocasionalmente) jogamos. (Dica: quando o texto está [[00 - Maps of Content/Website/Homepage\|assim]], significa que é um link em que podem clicar para saber mais informaçóes!)
+Bem vindos ao Universo de Aylar, um lugar onde terão acesso direto a uma parte do meu Vault do Obsidian, organizado num formato de Wiki, para fácil acesso a informações sobre o Sistema e o Universo dos TTRPGs que (ocasionalmente) jogamos. (Dica: quando o texto está [[00 - Maps of Content/Website/Homepage\|assim]], significa que é um link em que podem clicar para saber mais informações! Quando o texto está [[não há página nenhuma\|assim]], significa que é um link para uma página que ou não está pública ainda, ou simplesmente ainda não existe.)
 
 Campanhas Passadas: [[02 - Areas/RPG/O Universo de Aylar/01 - O Ataque à Câmara dos Nobres/00 - Info Geral\|O Ataque à Câmara dos Nobres]]
 Campanhas Ativas: [[02 - Areas/RPG/O Universo de Aylar/02 - Trieto Caótico/00 - Info Geral\|Trieto Caótico]]
@@ -41,10 +41,10 @@ Campanhas Ativas: [[02 - Areas/RPG/O Universo de Aylar/02 - Trieto Caótico/00 -
 #### Eventos Históricos
 | Evento                                                                                                                                      | Data                                                                                                                                                               |
 | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/O Ataque à Câmara dos Nobres\|O Ataque à Câmara dos Nobres]] | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/00 - Convenções Históricas#Sistema Pós- A Reconstituição Reconstituição\|Ano 0]] |
 | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Reconstituição\|A Reconstituição]]                         | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/00 - Convenções Históricas\|Ano 0]]                                              |
 | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Divina Guerra\|A Divina Guerra]]                           | ~ 4730 - 4310 AR                                                                                                                                                   |
 | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Traição de Vaelthor\|A Traição de Vaelthor]]               | ~ 4730 AR                                                                                                                                                          |
+| [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/O Ataque à Câmara dos Nobres\|O Ataque à Câmara dos Nobres]] | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/00 - Convenções Históricas#Sistema Pós- A Reconstituição Reconstituição\|Ano 0]] |
 
 { .block-language-dataview}
 

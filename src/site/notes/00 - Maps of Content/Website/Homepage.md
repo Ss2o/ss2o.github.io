@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Homepage.md","permalink":"/Homepage/","title":"O Universo de Aylar","hide":true,"tags":["gardenEntry"],"created":"2026-01-15T13:54:26.772+00:00","updated":"2026-01-17T04:24:10.774+00:00"}
+{"dg-publish":true,"dg-path":"Homepage.md","permalink":"/Homepage/","title":"O Universo de Aylar","hide":true,"tags":["gardenEntry"],"created":"2026-01-15T13:54:26.772+00:00","updated":"2026-01-24T14:15:54.418+00:00"}
 ---
 
 # O Universo de Aylar
@@ -43,8 +43,8 @@ Campanhas Ativas: [[02 - Areas/RPG/O Universo de Aylar/02 - Trieto Caótico/00 -
 | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/O Ataque à Câmara dos Nobres\|O Ataque à Câmara dos Nobres]] | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/00 - Convenções Históricas#Sistema Pós- A Reconstituição Reconstituição\|Ano 0]] |
 | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Reconstituição\|A Reconstituição]]                         | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/00 - Convenções Históricas\|Ano 0]]                                              |
-| [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Traição de Vaelthor\|A Traição de Vaelthor]]               | ~ 4730 AR                                                                                                                                                          |
 | [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Divina Guerra\|A Divina Guerra]]                           | ~ 4730 - 4310 AR                                                                                                                                                   |
+| [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Traição de Vaelthor\|A Traição de Vaelthor]]               | ~ 4730 AR                                                                                                                                                          |
 
 { .block-language-dataview}
 
@@ -60,26 +60,26 @@ Campanhas Ativas: [[02 - Areas/RPG/O Universo de Aylar/02 - Trieto Caótico/00 -
 ## Sistema 
 
 ### Stats
-| Mecânica                                                                              | Versão da Última Modificação                                                                    |
-| ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Stats/Sorte (LUK)\|Sorte (LUK)]] | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/changelog-v0.2.0\|v0.2.0]] |
+| Mecânica                                                                              | Versão da Última Modificação                                                          |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Stats/Sorte (LUK)\|Sorte (LUK)]] | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] |
 
 { .block-language-dataview}
 
 ### Ações
-| Mecânica                                                                                                                  | Versão da Última Modificação                                                                    |
-| ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Ações/Ações, Reações e Ações Livres\|Ações, Reações e Ações Livres]] | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/changelog-v0.2.0\|v0.2.0]] |
-| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Ações/Criação de Spells\|Criação de Spells]]                         | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/changelog-v0.2.0\|v0.2.0]] |
-| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Ações/Critical Hits\|Critical Hits]]                                 | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/changelog-v0.2.0\|v0.2.0]] |
-| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Ações/Forçar Dados\|Forçar Dados]]                                   | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/changelog-v0.2.0\|v0.2.0]] |
+| Mecânica                                                                                                                  | Versão da Última Modificação                                                          |
+| ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Ações/Ações, Reações e Ações Livres\|Ações, Reações e Ações Livres]] | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] |
+| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Ações/Criação de Spells\|Criação de Spells]]                         | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] |
+| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Ações/Critical Hits\|Critical Hits]]                                 | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] |
+| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Ações/Forçar Dados\|Forçar Dados]]                                   | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] |
 
 { .block-language-dataview}
 
 ### Changelogs
-| Versão                                                                                                             | Data de Publicação |
-| ------------------------------------------------------------------------------------------------------------------ | ------------------ |
-| <ul><li>[[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/changelog-v0.2.0.md\\|v0.2.0]]</li></ul> | 09/01/2026 18:22   |
+| Versão                                                                                | Data de Publicação |
+| ------------------------------------------------------------------------------------- | ------------------ |
+| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] | 09/01/2026 18:22   |
 
 { .block-language-dataview}
 

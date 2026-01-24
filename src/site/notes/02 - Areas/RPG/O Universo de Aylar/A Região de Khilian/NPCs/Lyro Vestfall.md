@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/NPCs/Lyro Vestfall.md","permalink":"/A Região de Khilian/NPCs/Lyro Vestfall/","tags":["NPC","aylar"],"created":"2026-01-24T14:48:08.555+00:00","updated":"2026-01-24T15:31:44.942+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/NPCs/Lyro Vestfall.md","permalink":"/A Região de Khilian/NPCs/Lyro Vestfall/","tags":["NPC","aylar"],"created":"2026-01-24T14:48:08.555+00:00","updated":"2026-01-24T15:36:04.031+00:00"}
 ---
 
 > [!INFO|float-right|] 
@@ -7,7 +7,7 @@
  > 
  > | Character Portrait |
  > |----------------------|
- > |<img src=/img/user/03%20-%20Resources/RPG/Images/Lyro%20Vestfall%202.png width=250>|
+ > |<img src=/img/user/03%20-%20Resources/RPG/Images/Lyro%20Vestfall.png width=250>|
  > |Lyro Vestfall|
 
 ## Overview

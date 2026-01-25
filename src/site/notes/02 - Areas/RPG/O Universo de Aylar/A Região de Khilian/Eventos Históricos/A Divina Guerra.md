@@ -1,14 +1,14 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Eventos Históricos/A Divina Guerra.md","permalink":"/A Região de Khilian/Eventos Históricos/A Divina Guerra/","tags":["evento-histórico","khilian","aylar"],"created":"2026-01-10T16:29:27.797+00:00","updated":"2026-01-11T23:35:26.888+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Eventos Históricos/A Divina Guerra.md","permalink":"/A Região de Khilian/Eventos Históricos/A Divina Guerra/","tags":["evento-histórico","khilian","aylar"],"created":"2026-01-10T16:29:27.797+00:00","updated":"2026-01-25T16:20:56.812+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Data:** ~ 4730 - 4310 AR
 
 A Divina Guerra foi travada entre [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Vaelthor\|Vaelthor]] e os seus irmãos [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Helisara\|Helisara]], [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Sylara\|Sylara]] e [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Durnovar\|Durnovar]], tendo durado vários séculos. A Guerra teve início após a [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/A Divina Guerra#A Primeira Batalha dos Deuses\|Primeira Batalha dos Deuses]], tendo sido despoletada pel'[[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Traição de Vaelthor\|A Traição de Vaelthor]], prolongando-se até à [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/A Divina Guerra#A Segunda Batalha dos Deuses\|Segunda Batalha dos Deuses]], tendo esta terminado na derrota de [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Vaelthor\|Vaelthor]] e na consolidação de [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Helisara\|Helisara]] como Rainha dos Deuses.
 
-## Segundo [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/A Divina Guerra\|A Divina Guerra, de Sylver Arya]]:
+# Segundo [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/A Divina Guerra\|A Divina Guerra, de Sylver Arya]]:
 
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/A Região de Khilian/Documentos Históricos/A Divina Guerra/#this-title" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">

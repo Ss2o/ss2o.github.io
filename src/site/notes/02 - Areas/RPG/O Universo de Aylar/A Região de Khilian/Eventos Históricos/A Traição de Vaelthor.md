@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Eventos Históricos/A Traição de Vaelthor.md","permalink":"/A Região de Khilian/Eventos Históricos/A Traição de Vaelthor/","tags":["khilian","evento-histórico","aylar"],"created":"2025-09-19T01:21:26.441+01:00","updated":"2026-01-11T23:14:53.256+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Eventos Históricos/A Traição de Vaelthor.md","permalink":"/A Região de Khilian/Eventos Históricos/A Traição de Vaelthor/","tags":["khilian","evento-histórico","aylar"],"created":"2025-09-19T01:21:26.441+01:00","updated":"2026-01-25T16:20:52.548+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Data:** ~ 4730 AR
 

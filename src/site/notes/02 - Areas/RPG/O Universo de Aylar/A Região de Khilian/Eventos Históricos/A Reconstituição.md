@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Eventos Históricos/A Reconstituição.md","permalink":"/A Região de Khilian/Eventos Históricos/A Reconstituição/","tags":["evento-histórico","khilian","aylar"],"created":"2025-02-08T14:14:59.817+00:00","updated":"2026-01-11T19:09:19.492+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Eventos Históricos/A Reconstituição.md","permalink":"/A Região de Khilian/Eventos Históricos/A Reconstituição/","tags":["evento-histórico","khilian","aylar"],"created":"2025-02-08T14:14:59.817+00:00","updated":"2026-01-25T16:20:51.438+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Data:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/00 - Convenções Históricas\|Ano 0]]
 

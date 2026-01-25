@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Libercaoticismo.md","permalink":"/A Região de Khilian/Correntes Religiosas/Libercaoticismo/","tags":["religião","khilian","aylar"],"created":"2025-02-08T16:20:37.761+00:00","updated":"2026-01-11T22:19:07.119+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Libercaoticismo.md","permalink":"/A Região de Khilian/Correntes Religiosas/Libercaoticismo/","tags":["religião","khilian","aylar"],"created":"2025-02-08T16:20:37.761+00:00","updated":"2026-01-25T16:19:48.909+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Divindade Principal:** [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Vaelthor\|Vaelthor]]
 **Incidência:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Slewell\|Slewell]]

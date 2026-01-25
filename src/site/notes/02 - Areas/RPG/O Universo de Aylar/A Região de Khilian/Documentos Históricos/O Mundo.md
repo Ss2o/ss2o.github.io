@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Documentos Históricos/O Mundo.md","permalink":"/A Região de Khilian/Documentos Históricos/O Mundo/","title":"O Mundo","tags":["doc-histórico","khilian","aylar"],"created":"2025-02-25T18:08:49.342+00:00","updated":"2026-01-14T02:21:13.028+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Documentos Históricos/O Mundo.md","permalink":"/A Região de Khilian/Documentos Históricos/O Mundo/","title":"O Mundo","tags":["doc-histórico","khilian","aylar"],"created":"2025-02-25T18:08:49.342+00:00","updated":"2026-01-25T16:20:11.982+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Título:** O Mundo
 **Autor:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/NPCs/Sylver Arya\|Sylver Arya]]

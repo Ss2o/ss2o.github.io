@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Generalismo-Clássico.md","permalink":"/A Região de Khilian/Correntes Religiosas/Generalismo-Clássico/","title":"Generalismo Clássico","tags":["religião","khilian","aylar"],"created":"2025-02-25T18:08:49.442+00:00","updated":"2026-01-17T02:30:35.920+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Generalismo-Clássico.md","permalink":"/A Região de Khilian/Correntes Religiosas/Generalismo-Clássico/","title":"Generalismo Clássico","tags":["religião","khilian","aylar"],"created":"2025-02-25T18:08:49.442+00:00","updated":"2026-01-25T16:19:46.199+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Divindade Principal:** [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Helisara\|Helisara]],[[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Vaelthor\|Vaelthor]],[[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Sylara\|Sylara]],[[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Durnovar\|Durnovar]],[[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Aeonir\|Aeonir]]
 **Incidência:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Slewell\|Slewell]]

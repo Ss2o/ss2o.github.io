@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Eventos Históricos/O Ataque à Câmara dos Nobres.md","permalink":"/A Região de Khilian/Eventos Históricos/O Ataque à Câmara dos Nobres/","tags":["evento-histórico","khilian","aylar"],"created":"2026-01-11T19:08:14.764+00:00","updated":"2026-01-24T14:45:33.106+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Eventos Históricos/O Ataque à Câmara dos Nobres.md","permalink":"/A Região de Khilian/Eventos Históricos/O Ataque à Câmara dos Nobres/","tags":["evento-histórico","khilian","aylar"],"created":"2026-01-11T19:08:14.764+00:00","updated":"2026-01-25T16:20:53.626+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Data:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Documentos Históricos/00 - Convenções Históricas#Sistema Pós- A Reconstituição Reconstituição\|Ano 0]]
 

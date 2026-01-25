@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Generalismo-Pós-Reconstituição.md","permalink":"/A Região de Khilian/Correntes Religiosas/Generalismo-Pós-Reconstituição/","title":"Generalismo Pós-Reconstituição","tags":["religião","khilian","aylar"],"created":"2025-09-05T20:47:20.061+01:00","updated":"2026-01-17T02:30:19.606+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Generalismo-Pós-Reconstituição.md","permalink":"/A Região de Khilian/Correntes Religiosas/Generalismo-Pós-Reconstituição/","title":"Generalismo Pós-Reconstituição","tags":["religião","khilian","aylar"],"created":"2025-09-05T20:47:20.061+01:00","updated":"2026-01-25T16:19:47.325+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Divindade Principal:** [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Helisara\|Helisara]],[[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Sylara\|Sylara]],[[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Durnovar\|Durnovar]],[[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Aeonir\|Aeonir]]
 **Incidência:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Ekhalis\|Ekhalis]]

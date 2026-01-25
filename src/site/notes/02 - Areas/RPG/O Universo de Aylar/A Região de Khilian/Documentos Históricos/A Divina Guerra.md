@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Documentos Históricos/A Divina Guerra.md","permalink":"/A Região de Khilian/Documentos Históricos/A Divina Guerra/","title":"A Divina Guerra","tags":["doc-histórico","khilian","aylar"],"created":"2026-01-11T17:55:17.182+00:00","updated":"2026-01-14T02:21:12.970+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Documentos Históricos/A Divina Guerra.md","permalink":"/A Região de Khilian/Documentos Históricos/A Divina Guerra/","title":"A Divina Guerra","tags":["doc-histórico","khilian","aylar"],"created":"2026-01-11T17:55:17.182+00:00","updated":"2026-01-25T16:20:07.069+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Título:** A Divina Guerra
 **Autor:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/NPCs/Sylver Arya\|Sylver Arya]]

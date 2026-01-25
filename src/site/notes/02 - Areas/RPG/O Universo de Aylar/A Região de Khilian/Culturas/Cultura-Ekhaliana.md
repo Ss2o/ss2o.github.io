@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Culturas/Cultura-Ekhaliana.md","permalink":"/A Região de Khilian/Culturas/Cultura-Ekhaliana/","title":"Cultura Ekhaliana","tags":["cultura","khilian","aylar"],"created":"2025-02-08T16:10:07.592+00:00","updated":"2026-01-11T22:36:14.419+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Culturas/Cultura-Ekhaliana.md","permalink":"/A Região de Khilian/Culturas/Cultura-Ekhaliana/","title":"Cultura Ekhaliana","tags":["cultura","khilian","aylar"],"created":"2025-02-08T16:10:07.592+00:00","updated":"2026-01-25T16:19:55.763+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Incidência:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Ekhalis\|Ekhalis]],[[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Portis\|Portis]]
 

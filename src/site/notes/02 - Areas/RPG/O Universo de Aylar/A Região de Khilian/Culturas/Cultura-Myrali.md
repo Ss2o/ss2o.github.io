@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Culturas/Cultura-Myrali.md","permalink":"/A Região de Khilian/Culturas/Cultura-Myrali/","title":"Cultura Myrali","tags":["cultura","khilian","aylar"],"created":"2025-09-05T21:19:51.719+01:00","updated":"2026-01-11T20:59:08.293+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Culturas/Cultura-Myrali.md","permalink":"/A Região de Khilian/Culturas/Cultura-Myrali/","title":"Cultura Myrali","tags":["cultura","khilian","aylar"],"created":"2025-09-05T21:19:51.719+01:00","updated":"2026-01-25T16:19:59.497+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Incidência:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Slewell\|Slewell]],[[Morthur\|Morthur]],[[Sorthur\|Sorthur]],[[Tomire\|Tomire]],[[Vadis\|Vadis]],[[Tondhur\|Tondhur]],[[Vodhulakis\|Vodhulakis]]
 

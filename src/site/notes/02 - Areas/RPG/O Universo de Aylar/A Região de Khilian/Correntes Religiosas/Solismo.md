@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Solismo.md","permalink":"/A Região de Khilian/Correntes Religiosas/Solismo/","tags":["religião","khilian","aylar"],"created":"2025-02-08T14:18:51.945+00:00","updated":"2026-01-11T22:25:47.573+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Solismo.md","permalink":"/A Região de Khilian/Correntes Religiosas/Solismo/","tags":["religião","khilian","aylar"],"created":"2025-02-08T14:18:51.945+00:00","updated":"2026-01-25T16:19:52.205+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Divindade Principal:** [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Helisara\|Helisara]]
 **Incidência:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Tharirun\|Tharirun]]

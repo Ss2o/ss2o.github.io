@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Cidades/Ekhalis.md","permalink":"/A Região de Khilian/Cidades/Ekhalis/","tags":["cidade","khilian","aylar"],"created":"2026-01-10T13:57:13.823+00:00","updated":"2026-01-24T15:15:54.131+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Cidades/Ekhalis.md","permalink":"/A Região de Khilian/Cidades/Ekhalis/","tags":["cidade","khilian","aylar"],"created":"2026-01-10T13:57:13.823+00:00","updated":"2026-01-25T16:19:09.281+00:00"}
 ---
 
 > [!INFO|float-right|] 
@@ -10,7 +10,7 @@
  > |<img src=/img/user/03%20-%20Resources/RPG/Images/Ekhalis.jpg width=350>|
  > |Ekhalis|
 
-## Overview
+# Overview
 
 **Região:** Ekhalis
 **Religião:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Correntes Religiosas/Generalismo-Pós-Reconstituição\|Generalismo Pós-Reconstituição]]
@@ -20,6 +20,7 @@
 
 Capital da Região, a Grã-Cidade de Ekhalis é composta por oito terrenos distintos, chamados Octantes, cada um governado por um Nobre Reinante. Todas as decisões maiores sobre a governação da cidade são tomadas na [[#Câmara dos Nobres]]. No Ano da [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Reconstituição\|Reconstituição]], os [[02 - Areas/RPG/O Universo de Aylar/01 - O Ataque à Câmara dos Nobres/00 - Info Geral#Personagens\|Grandes Heróis]] assistiram a um Conselho na Câmara dos Nobres, no qual ocorreu o Assassinato do [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/NPCs/Itass Odudau\|Nobre do Sul]], que levou os Heróis numa campanha que levaria à derrota de [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Vaelthor\|Vodhulkir]] e, subsequentemente, à [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Eventos Históricos/A Reconstituição\|Reconstituição]]. A Cidade deve o seu nome ao Rio Khali, ao qual são adjacentes os seus Octantes [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Ekhalis#Octantes Norte\|Norte]] e [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Ekhalis#Octante Noroeste\|Noroeste]].
 
+# Estrutura da Cidade
 ## Câmara dos Nobres
 
 Localizada na sala mais alta da Torre Central, que marca o centro geodésico da cidade, e o ponto de encontro de todos os oito Octantes. A Câmara dos Nobres é o local onde se reúne o Conselho da Cidade, juntando os oito Nobres Reinantes de cada Octante, assim como, ocasionalmente, os seus conselheiros pessoais.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Marcos Gegráficos/Rios/Thur.md","permalink":"/A Região de Khilian/Marcos Gegráficos/Rios/Thur/","tags":["rio","khilian","#marco-geográfico","aylar"],"created":"2025-02-08T14:28:49.068+00:00","updated":"2026-01-16T01:56:24.254+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Marcos Gegráficos/Rios/Thur.md","permalink":"/A Região de Khilian/Marcos Gegráficos/Rios/Thur/","tags":["rio","khilian","#marco-geográfico","aylar"],"created":"2025-02-08T14:28:49.068+00:00","updated":"2026-01-25T16:21:42.726+00:00"}
 ---
 
 > [!INFO|float-right|] 
@@ -10,7 +10,7 @@
  > |<img src=/img/user/03%20-%20Resources/RPG/Images/Thur.png width=250>|
  > |Rio Thur|
 
-## Overview
+# Overview
 
 **Região:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Marcos Gegráficos/Grandes Regiões/Myral\|Myral]]
 

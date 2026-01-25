@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Paternalismo.md","permalink":"/A Região de Khilian/Correntes Religiosas/Paternalismo/","tags":["religião","khilian","aylar"],"created":"2025-02-08T15:04:17.456+00:00","updated":"2026-01-14T02:21:12.943+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Paternalismo.md","permalink":"/A Região de Khilian/Correntes Religiosas/Paternalismo/","tags":["religião","khilian","aylar"],"created":"2025-02-08T15:04:17.456+00:00","updated":"2026-01-25T16:19:49.684+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Divindade Principal:** [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Vaelion\|Vaelion]],(E todos Os Cinco)
 **Incidência:** Unknown

@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Aeonismo.md","permalink":"/A Região de Khilian/Correntes Religiosas/Aeonismo/","tags":["religião","khilian","aylar"],"created":"2025-02-08T14:09:18.964+00:00","updated":"2026-01-14T02:21:12.820+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Correntes Religiosas/Aeonismo.md","permalink":"/A Região de Khilian/Correntes Religiosas/Aeonismo/","tags":["religião","khilian","aylar"],"created":"2025-02-08T14:09:18.964+00:00","updated":"2026-01-25T16:19:42.374+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Divindade Principal:** [[02 - Areas/RPG/O Universo de Aylar/Divindades/Superiores/Aeonir\|Aeonir]]
 **Incidência:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Fizora\|Fizora]],[[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/Cidades/Portis\|Portis]]

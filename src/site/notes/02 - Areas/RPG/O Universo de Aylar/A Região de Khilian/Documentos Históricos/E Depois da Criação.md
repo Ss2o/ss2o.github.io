@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/Documentos Históricos/E Depois da Criação.md","permalink":"/A Região de Khilian/Documentos Históricos/E Depois da Criação/","title":"E Depois da Criação?","tags":["doc-histórico","khilian","aylar"],"created":"2025-09-21T18:35:53.058+01:00","updated":"2026-01-21T22:45:01.431+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/Documentos Históricos/E Depois da Criação.md","permalink":"/A Região de Khilian/Documentos Históricos/E Depois da Criação/","title":"E Depois da Criação?","tags":["doc-histórico","khilian","aylar"],"created":"2025-09-21T18:35:53.058+01:00","updated":"2026-01-25T16:20:09.592+00:00"}
 ---
 
-## Overview
+# Overview
 
 **Título:** E Depois da Criação?
 **Autor:** [[02 - Areas/RPG/O Universo de Aylar/A Região de Khilian/NPCs/Myrio Arya\|Myrio Arya]]

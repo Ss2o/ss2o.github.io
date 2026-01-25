@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Homepage.md","permalink":"/Homepage/","title":"O Universo de Aylar","hide":true,"tags":["gardenEntry"],"created":"2026-01-15T13:54:26.772+00:00","updated":"2026-01-25T17:28:29.938+00:00"}
+{"dg-publish":true,"dg-path":"Homepage.md","permalink":"/Homepage/","title":"O Universo de Aylar","hide":true,"tags":["gardenEntry"],"created":"2026-01-15T13:54:26.772+00:00","updated":"2026-01-25T17:29:10.240+00:00"}
 ---
 
 # O Universo de Aylar
@@ -71,6 +71,8 @@ Campanhas Ativas: [[02 - Areas/RPG/O Universo de Aylar/02 - Trieto Caótico/00 -
 { .block-language-dataview}
 
 ### Ações
+
+[[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Sistema de Combate\|Sistema de Combate]]
 | Mecânica                                                                                                                  | Versão da Última Modificação                                                          |
 | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
 | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Ações/Ações, Reações e Ações Livres\|Ações, Reações e Ações Livres]] | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] |

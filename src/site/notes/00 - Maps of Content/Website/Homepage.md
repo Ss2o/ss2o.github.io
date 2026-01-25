@@ -80,6 +80,7 @@ Campanhas Ativas: [[02 - Areas/RPG/O Universo de Aylar/02 - Trieto Caótico/00 -
 | Versão                                                                                | Data de Publicação |
 | ------------------------------------------------------------------------------------- | ------------------ |
 | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] | 09/01/2026 18:22   |
+| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.1\|v0.2.1]] | 25/01/2026 15:05   |
 
 { .block-language-dataview}
 

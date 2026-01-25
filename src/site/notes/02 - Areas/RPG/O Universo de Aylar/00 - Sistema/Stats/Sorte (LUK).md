@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"00 - Sistema/Stats/Sorte (LUK).md","permalink":"/00 - Sistema/Stats/Sorte (LUK)/","tags":["mecânica","aylar"],"created":"2026-01-09T01:00:44.594+00:00","updated":"2026-01-25T16:17:44.016+00:00"}
+{"dg-publish":true,"dg-path":"00 - Sistema/Stats/Sorte (LUK).md","permalink":"/00 - Sistema/Stats/Sorte (LUK)/","tags":["mecânica","aylar"],"created":"2026-01-09T01:00:44.594+00:00","updated":"2026-01-25T17:47:00.093+00:00"}
 ---
 
 # Overview
@@ -15,5 +15,6 @@ Como os outros stats, este é definido por um número de 1 a 20, com um modifica
 
 # Roll20
 
-![Luck Roll20.gif](/img/user/03%20-%20Resources/RPG/Images/Luck%20Roll20.gif)
+Quando selecionarem o vosso token, no canto superior esquerdo vão ver uma caixa a dizer "Luck_Check", se clicarem aí, o Roll20 roda um check de Sorte (essencialmente 1d20+LUK)
 
+![Luck Roll.png](/img/user/03%20-%20Resources/RPG/Images/Luck%20Roll.png)

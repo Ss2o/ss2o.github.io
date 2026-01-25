@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"A Região de Khilian/NPCs/Steuen Gouriard.md","permalink":"/A Região de Khilian/NPCs/Steuen Gouriard/","tags":["NPC","aylar","#khilian"],"created":"2026-01-11T19:29:25.421+00:00","updated":"2026-01-25T17:18:14.066+00:00"}
+{"dg-publish":true,"dg-path":"A Região de Khilian/NPCs/Steuen Gouriard.md","permalink":"/A Região de Khilian/NPCs/Steuen Gouriard/","tags":["NPC","aylar","#khilian"],"created":"2026-01-11T19:29:25.421+00:00","updated":"2026-01-25T17:34:53.019+00:00"}
 ---
 
 > [!INFO|float-right|] 

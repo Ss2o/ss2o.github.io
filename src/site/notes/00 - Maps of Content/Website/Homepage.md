@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Homepage.md","permalink":"/Homepage/","title":"O Universo de Aylar","hide":true,"tags":["gardenEntry"],"created":"2026-01-15T13:54:26.772+00:00","updated":"2026-01-24T14:59:02.908+00:00"}
+{"dg-publish":true,"dg-path":"Homepage.md","permalink":"/Homepage/","title":"O Universo de Aylar","hide":true,"tags":["gardenEntry"],"created":"2026-01-15T13:54:26.772+00:00","updated":"2026-01-25T17:28:29.938+00:00"}
 ---
 
 # O Universo de Aylar
@@ -59,6 +59,10 @@ Campanhas Ativas: [[02 - Areas/RPG/O Universo de Aylar/02 - Trieto Caótico/00 -
 
 ## Sistema 
 
+### Equipamento
+
+[[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/Itens/Database de Equipamento\|Database de Equipamento]]
+
 ### Stats
 | Mecânica                                                                              | Versão da Última Modificação                                                          |
 | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
@@ -79,8 +83,8 @@ Campanhas Ativas: [[02 - Areas/RPG/O Universo de Aylar/02 - Trieto Caótico/00 -
 ### Changelogs
 | Versão                                                                                | Data de Publicação |
 | ------------------------------------------------------------------------------------- | ------------------ |
-| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] | 09/01/2026 18:22   |
 | [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.1\|v0.2.1]] | 25/01/2026 15:05   |
+| [[02 - Areas/RPG/O Universo de Aylar/00 - Sistema/00 - Changelogs/v0.2.0\|v0.2.0]] | 09/01/2026 18:22   |
 
 { .block-language-dataview}
 
